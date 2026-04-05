@@ -1,0 +1,28 @@
+{
+  "name": "bacend",
+  "version": "1.0.0",
+  "description": "this is my first program to be deployed on the digital ocean",
+  "keywords": [
+    "first",
+    "chaiCode"
+  ],
+  "homepage": "https://github.com/qasimhaleem/Backend-Chai#readme",
+  "bugs": {
+    "url": "https://github.com/qasimhaleem/Backend-Chai/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qasimhaleem/Backend-Chai.git"
+  },
+  "license": "ISC",
+  "author": "qasimhaleem",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1"
+  }
+}

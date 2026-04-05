@@ -41,7 +41,7 @@ const githubData = {
 }
 
 app.get('/', (req, res) => {
-    res.send('Hello World!')
+    res.send('this bacend is developed by muhammad Qasim')
 })
 app.get('/login', (req, res) => {
     res.send('pleas login')
